@@ -1,0 +1,28 @@
+Post-processing run: 2026-03-19 16:36:34
+Input : /speech/akshaya/multiconvformer/ebranchformer/tamil/big_cdac/ProcessnoOVERLAP_18epoch_inf_results_EBFINFER/ta_sun_news.csv
+Output: /speech/akshaya/multiconvformer/ebranchformer/tamil/big_cdac/ProcessnoOVERLAP_18epoch_inf_results_EBFINFER/clean_ta_sun_news.csv
+----------------------------------------------------------------------
+Total rows loaded: 5
+
+=== STEP 1: TIME CONTINUITY ===
+[TIME] ✓ All rows are perfectly contiguous — no gaps or overlaps.
+
+=== STEP 2: BOUNDARY DEDUPLICATION ===
+[DEDUP-FUZZY] Row trimmed — removed 13 word(s) from end of previous row: 'எதிர்த்தும் பணி நிரந்தரம் உள்ளிட்ட கோரிக்கைகளை வலியுறுத்தியும் அந்த மண்டலங்களைச் சேர்ந்த தூய்மைப் பணியாளர்கள் ரிபன் மாளிகம்'
+[DEDUP-FUZZY] Row trimmed — removed 11 word(s) from end of previous row: 'சென்னை உயர்நீதிமன்றத்தில் வழக்கு தொடரப்பட்டது. ரிபன் மாளிகை முன்பாக போராட்டம் நடத்தும் தூய்மைப் பணியாளர்களை'
+[DEDUP] 2 row(s) cleaned.
+
+=== STEP 3: FRAGMENT / MID-WORD FLAGS ===
+[FRAGMENT] Row 1 (0.0s → 14.56s): ends without sentence-ending punctuation (last char: 'ை')
+           Text: சென்னைகள் ரிபன் மாளிகை முன்பு கடந்த பதிமூன்று நாட்களாக போராட்டத்தில் ஈடுபட்டு வந...
+[FRAGMENT] Row 2 (14.56s → 29.36s): ends without sentence-ending punctuation (last char: ',')
+           Text: எதிர்த்தும் பணி நிரந்தரம் உள்ளிட்ட கோரிக்கைகளை வலியுறுத்தியும், அந்த மண்டலங்களைச...
+[FRAGMENT] Row 4 (49.36s → 69.36s): ends with Tamil virama (mid-word cut)
+           Text: குண்டு கட்டாக தூக்கிச் சென்றன, போராட்டத்தில் ஈடுபட்ட பெண் தூய்மைப் பணியாளர்களையு...
+
+=== SUMMARY ===
+Total rows          : 5
+Time issues found   : 0
+Rows deduplicated   : 2
+Fragment rows flagged: 3
+  (Flagged rows are kept in the CSV — review manually)
